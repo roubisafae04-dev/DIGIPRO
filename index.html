@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Questionnaire DIGIPRO</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f6f8;
+      padding: 20px;
+    }
+    .container {
+      max-width: 800px;
+      margin: auto;
+      background: #fff;
+      padding: 25px;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    }
+    h1, h2 {
+      color: #0a2a43;
+    }
+    .question {
+      margin-bottom: 20px;
+    }
+    label {
+      display: block;
+      margin-bottom: 5px;
+    }
+    input[type="radio"], input[type="checkbox"] {
+      margin-right: 8px;
+    }
+    input[type="number"], input[type="text"] {
+      width: 120px;
+      padding: 5px;
+    }
+    button {
+      background: #0a2a43;
+      color: #fff;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      font-size: 16px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Questionnaire – DIGIPRO</h1>
+
+    <h2>1. Avez-vous déjà eu besoin de ces services ?</h2>
+    <div class="question">
+      <label>CV professionnel ou optimisation LinkedIn ?</label>
+      <input type="radio" name="cv" /> Oui
+      <input type="radio" name="cv" /> Non
+    </div>
+    <div class="question">
+      <label>Vidéo courte sans prise de vue (promotion, réseaux sociaux) ?</label>
+      <input type="radio" name="video" /> Oui
+      <input type="radio" name="video" /> Non
+    </div>
+    <div class="question">
+      <label>Impression personnalisée (T-shirt, mug, cadre…) ?</label>
+      <input type="radio" name="print" /> Oui
+      <input type="radio" name="print" /> Non
+    </div>
+    <div class="question">
+      <label>Création d’un site web simple ou professionnel ?</label>
+      <input type="radio" name="site" /> Oui
+      <input type="radio" name="site" /> Non
+    </div>
+
+    <h2>2. Importance de chaque service (0% à 100%)</h2>
+    <label>CV & LinkedIn : <input type="number" min="0" max="100" /> %</label>
+    <label>Montage vidéo : <input type="number" min="0" max="100" /> %</label>
+    <label>Impression personnalisée : <input type="number" min="0" max="100" /> %</label>
+    <label>Site web : <input type="number" min="0" max="100" /> %</label>
+
+    <h2>3. Êtes-vous prêt(e) à payer pour ces services ?</h2>
+    <label>Services digitaux (CV – Vidéo – Site web)</label>
+    <input type="radio" name="digital" /> Oui
+    <input type="radio" name="digital" /> Non
+
+    <label>Impression personnalisée</label>
+    <input type="radio" name="printpay" /> Oui
+    <input type="radio" name="printpay" /> Non
+
+    <p>Budget approximatif :</p>
+    <input type="radio" name="budget" /> Moins de 100 DH<br>
+    <input type="radio" name="budget" /> 100 – 300 DH<br>
+    <input type="radio" name="budget" /> 300 – 600 DH<br>
+    <input type="radio" name="budget" /> Plus de 600 DH
+
+    <h2>4. Comment préférez-vous recevoir le service ?</h2>
+    <input type="checkbox" /> En ligne (WhatsApp – Email)<br>
+    <input type="checkbox" /> Présentiel<br>
+    <input type="checkbox" /> Les deux
+
+    <h2>5. Pensez-vous que ce projet peut réussir dans votre ville ?</h2>
+    <input type="radio" name="success" /> Oui
+    <input type="radio" name="success" /> Non
+    <br><br>
+    Pourcentage estimé : <input type="number" min="0" max="100" /> %
+
+    <h2>6. Quel service a le plus de demande selon vous ?</h2>
+    <input type="radio" name="demand" /> CV & LinkedIn<br>
+    <input type="radio" name="demand" /> Montage vidéo<br>
+    <input type="radio" name="demand" /> Impression personnalisée<br>
+    <input type="radio" name="demand" /> Création de sites web<br>
+    Autre : <input type="text" />
+
+    <h2>7. Pourriez-vous devenir client(e) DIGIPRO à l’avenir ?</h2>
+    <input type="radio" name="client" /> Oui
+    <input type="radio" name="client" /> Non
+    <br><br>
+    Pourcentage : <input type="number" min="0" max="100" /> %
+
+    <br><br>
+    <button>Envoyer</button>
+  </div>
+</body>
+</html>
